@@ -1,8 +1,10 @@
 # Četa
 
-Namespace stub. Part of the Strategos Suite.
+Forensic personnel management. Part of the Strategos Suite.
+
+GitHub: https://github.com/ShadowStrike-CTF/ceta
 
 ---
 
-*© 2026 Strategos Pty Ltd. All rights reserved.*
-*Aut Viam Inveniam Aut Faciam*
+© 2026 Strategos Pty Ltd. All rights reserved.
+Aut Viam Inveniam Aut Faciam
