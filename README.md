@@ -1,6 +1,6 @@
 # Četa
 
-Forensic personnel management. Part of the Strategos Suite.
+Strategos tool. Coming soon.
 
 GitHub: https://github.com/ShadowStrike-CTF/ceta
 
